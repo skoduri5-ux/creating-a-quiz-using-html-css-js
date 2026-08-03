@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>THE QUIZ</title>
+        <link rel="stylesheet" href="quiz.css">
+    </head>
+    <body>
+        <div>
+            <h1 class="heading">HTML BASIC QUESTIONS</h1>
+        </div>
+        <div class="container">
+            <div class="question">1. Full form HTML?</div><br>
+            <div class="options">
+                <input type="radio" id="html" name="q1" value="correct">
+                <label for="html">HyperText Markup Language</label><br>
+                <input type="radio" id="htm" name="q1" value="wrong">
+                <label for="htm">Hyper Text Markup</label><br>
+                <input type="radio" id="ml" name="q1" value="wrong">
+                <label for="ml">HighText Markdown Language</label><br>
+                <input type="radio" id="ht" name="q1" value="wrong">
+                <label for="ht">Hyper Trainer Marking Language</label><br>
+                <br><button class="clear" onclick="clearSelection('q1')">clear</button>
+            </div><br>
+            <div class="question">2. Which HTML tag is used to display an image?</div><br>
+            <div class="options">
+                <input type="radio" id="image" name="q2" value="wrong">
+                <label for="image">image</label><br>
+                <input type="radio" id="img" name="q2" value="correct">
+                <label for="img">img</label><br>
+                <input type="radio" id="pic" name="q2" value="wrong">
+                <label for="pic">pic</label><br>
+                <input type="radio" id="src" name="q2" value="wrong">
+                <label for="src">src</label><br>
+                <br><button class="clear" onclick="clearSelection('q2')">clear</button>
+            </div><br>
+            <div class="question">3. How do you add a background color in CSS?</div><br>
+            <div class="options">
+                <input type="radio" id="bg" name="q3" value="wrong" required>
+                <label for="bg">bg-color: red;</label><br>
+
+                <input type="radio" id="back" name="q3" value="wrong">
+                <label for="back">background: color red;</label><br>
+                
+                <input type="radio" id="cb" name="q3" value="wrong">
+                <label for="cb">color-background: red;</label><br>
+
+                <input type="radio" id="bc" name="q3" value="correct">
+                <label for="bc">background-color: red;</label><br>
+                <br><button class="clear" onclick="clearSelection('q3')">clear</button>
+            </div><br>
+            <div class="question">4. What is the correct HTML element for inserting a line break?</div><br>
+            <div class="options">
+                <input type="radio" id="br" name="q4" value="correct">
+                <label for="br">br</label><br>
+
+                <input type="radio" id="hr" name="q4" value="wrong">
+                <label for="hr">hr</label><br>
+                
+                <input type="radio" id="new" name="q4" value="wrong">
+                <label for="new">newline</label><br>
+
+                <input type="radio" id="bkr" name="q4" value="wrong">
+                <label for="bkr">bkr</label><br>
+                <br><button class="clear" onclick="clearSelection('q4')">clear</button>
+            </div><br>
+            <div class="question">5. Which property is used to change the text color in CSS?</div><br>
+            <div class="options">
+                <input type="radio" id="tc" name="q5" value="wrong">
+                <label for="tc">text-color</label><br>
+
+                <input type="radio" id="co" name="q5" value="correct">
+                <label for="co">color </label><br>
+                
+                <input type="radio" id="fc" name="q5" value="wrong">
+                <label for="fc">font-color</label><br>
+
+                <input type="radio" id="ts" name="q5" value="wrong">
+                <label for="ts">text-style</label><br>
+                <br><button class="clear" onclick="clearSelection('q5')">clear</button>
+            </div><br>
+            <div class="next-flex">
+                <a href="quiz2.html" class="next" onclick="checkAndSave(['q1','q2','q3','q4','q5'], 'quiz2.html')">Next &raquo;</a>
+            </div>
+        </div>
+        <script src="quiz.js"></script>
+    </body>
+</html>

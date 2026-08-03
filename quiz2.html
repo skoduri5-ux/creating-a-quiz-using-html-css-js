@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>THE QUIZ</title>
+        <link rel="stylesheet" href="quiz.css">
+    </head>
+    <body>
+        <div class="container2">
+            <div class="question">6. How can you make text bold in HTML?</div><br>
+            <div class="options">
+                <input type="radio" id="bo" name="q6" value="wrong">
+                <label for="bo">bode</label><br>
+                
+                <input type="radio" id="bold" name="q6" value="correct">
+                <label for="bold">bold</label><br>
+                
+                <input type="radio" id="fb" name="q6" value="wrong">
+                <label for="fb">Font-bold</label><br>
+                
+                <input type="radio" id="bld" name="q6" value="wrong">
+                <label for="bld">bld</label><br>
+                <br><button class="clear" onclick="clearSelection('q6')">clear</button>
+            </div><br>
+            <div class="question">7. What does the head tag contain in HTML?</div><br>
+            <div class="options">
+                <input type="radio" id="mc" name="q7" value="wrong">
+                <label for="mc">Main content</label><br>
+
+                <input type="radio" id="fs" name="q7" value="wrong">
+                <label for="fs"> Footer scripts</label><br>
+                
+                <input type="radio" id="link" name="q7" value="correct">
+                <label for="link">Metadata and links </label><br>
+                
+                <input type="radio" id="vh" name="q7" value="wrong">
+                <label for="vh">Visible header</label><br>
+                <br><button class="clear" onclick="clearSelection('q7')">clear</button>
+            </div><br>
+            <div class="question">8. Which is the correct way to link a CSS file in HTML?</div><br>
+            <div class="options">
+                <input type="radio" id="href" name="q8" value="wrong">
+                <label for="href">style href="style.css"</label><br>
+
+                <input type="radio" id="css" name="q8" value="wrong">
+                <label for="css">css src="style.css"</label><br>
+                
+                <input type="radio" id="rel" name="q8" value="correct">
+                <label for="rel">link rel="stylesheet" href="style.css";</label><br>
+
+                <input type="radio" id="script" name="q8" value="wrong">
+                <label for="script">script src="style.css"</label><br>
+                <br><button class="clear" onclick="clearSelection('q8')">clear</button>
+            </div><br>
+            <div class="question">9.  Which tag is used to create a hyperlink in HTML?</div><br>
+            <div class="options">
+                <input type="radio" id="frh" name="q9" value="wrong">
+                <label for="frh">link</label><br>
+
+                <input type="radio" id="ferh" name="q9" value="wrong">
+                <label for="ferh">href</label><br>
+                
+                <input type="radio" id="a" name="q9" value="correct">
+                <label for="a">a</label><br>
+
+                <input type="radio" id="hyp" name="q9" value="wrong">
+                <label for="hyp">hyperlink</label><br>
+                <br><button class="clear" onclick="clearSelection('q9')">clear</button>
+            </div><br>
+            <div class="question">10. Which tag is used to create a button in html?</div><br>
+            <div class="options">
+                <input type="radio" id="btn" name="q10" value="wrong">
+                <label for="btn">btn</label><br>
+
+                <input type="radio" id="button" name="q10" value="correct">
+                <label for="button">button </label><br>
+                
+                <input type="radio" id="kfc" name="q10" value="wrong">
+                <label for="kfc">buton</label><br>
+
+                <input type="radio" id="nnn" name="q10" value="wrong">
+                <label for="nnn">none of the above</label><br>
+                <br><button class="clear" onclick="clearSelection('q10')">clear</button>
+            </div><br>
+            <div class="buton-group">
+                <a class="pre" href="quiz.html">previous</a>    
+                <a href="result.html" class="sub" onclick="checkAndSave(['q6','q7','q8','q9','q10'], 'result.html')">Submit</a>
+            </div>
+        </div>
+        <script src="quiz.js"></script>
+    </body>
+</html>
